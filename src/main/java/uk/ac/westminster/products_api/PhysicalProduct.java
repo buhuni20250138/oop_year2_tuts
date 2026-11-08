@@ -32,7 +32,7 @@ public class PhysicalProduct extends Product{
     }
 
   public String getSummary(){
-        return "Product |NAME: "+ getName() +" |price: "+ getPrice "weight| " +weightKg ;
+        return "Product |NAME: "+ getName() +" |price: "+ getPrice() "weight| " +weightKg ;
 
 
     }
