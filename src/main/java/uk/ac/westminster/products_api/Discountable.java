@@ -1,5 +1,7 @@
 package uk.ac.westminster.products_api;
 
 public interface Discountable {
-    public void
+
+    void applyDiscount(double rate);
+    double getDiscountedPrice();
 }
