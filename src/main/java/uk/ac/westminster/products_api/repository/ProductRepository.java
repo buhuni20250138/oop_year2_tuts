@@ -4,11 +4,13 @@ import uk.ac.westminster.products_api.Product;
 import java.util.List;
 import java.util.Optional;
 
-public class ProductRepository {
-}
-List <Product>findAll();
-Optional<Product>.findById(Long id);
+public interface ProductRepository {
 
-Product save(Product product);
-void delete(Long id);
+    List<Product> findAll();
+
+    Optional<Product> findById(Long id);
+
+    Product save(Product product);
+
+    void delete(Long id);
 }

@@ -1,11 +1,12 @@
-package uk.ac.westminster.products_api;
+package uk.ac.westminster.products_api.controller;
 
 import org.springframework.web.bind.annotation.RestController;
     import org.springframework.web.bind.annotation.GetMapping;
     import org.springframework.web.bind.annotation.PathVariable;
-    import org.springframework.web.bind.annotation.RequestMapping;
+import uk.ac.westminster.products_api.Address;
+import uk.ac.westminster.products_api.Customer;
 
-    @RestController
+@RestController
     public class CustomerController {
         @GetMapping("/{id}")
         public Customer getById(@PathVariable Long id) {
